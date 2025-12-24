@@ -1,0 +1,12 @@
+{
+    "extends": "@modelcontextprotocol/tsconfig",
+    "include": ["./", "src/server/auth__", "src/server/middleware__", "src/server/completable.ts", "src/server/express.ts", "src/server/mcp.ts", "src/server/server.ts", "src/server/sse.ts", "src/server/stdio.ts", "src/server/webStandardStreamableHttp.ts"],
+    "exclude": ["node_modules", "dist"],
+    "compilerOptions": {
+        "paths": {
+            "*": ["./*"],
+            "@modelcontextprotocol/core": ["./node_modules/@modelcontextprotocol/core/src/index.ts"],
+            "@modelcontextprotocol/test-helpers": ["./node_modules/@modelcontextprotocol/test-helpers/src/index.ts"]
+        }
+    }
+}
